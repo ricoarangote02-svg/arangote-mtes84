@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduHub Pro | Your Gateway to Knowledge</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Base Styles & Modern Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; background: #eef2f5; color: #333; line-height: 1.7; overflow-x: hidden; }
+
+        /* Decorated Scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(135deg, #4facfe, #00f2fe); border-radius: 10px; }
+
+        /* Modern Navigation Bar */
+        .navbar { 
+            display: flex; justify-content: space-between; align-items: center; 
+            padding: 15px 10%; background: #ffffff; position: sticky; 
+            top: 0; z-index: 1000; box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+            border-bottom: 3px solid #00f2fe;
+        }
+        .logo { font-size: 1.8rem; font-weight: 800; background: linear-gradient(135deg, #4facfe, #00f2fe); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .nav-links a { text-decoration: none; color: #555; margin-left: 25px; font-weight: 600; transition: color 0.3s; }
+        .nav-links a:hover { color: #4facfe; }
+
+        /* General Section Styling */
+        section { padding: 100px 10%; position: relative; }
+        h1, h2, h3 { font-weight: 800; margin-bottom: 20px; }
+        .section-title { text-align: center; font-size: 2.8rem; margin-bottom: 60px; color: #2c3e50; }
+
+        /* Decorated Content Box */
+        .content-box { 
+            background: white; padding: 40px; border-radius: 20px; 
+            margin-bottom: 30px; box-shadow: 0 8px 30px rgba(0,0,0,0.08); 
+            border: 1px solid #e1e8ed; transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .content-box:hover { transform: translateY(-5px); box-shadow: 0 12px 40px rgba(0,0,0,0.12); }
+        .icon { font-size: 2.5rem; color: #4facfe; margin-bottom: 20px; }
+
+        /* Decorated Elements */
+        .decoration-element { 
+            position: absolute; opacity: 0.1; font-size: 8rem; color: #4facfe; z-index: -1;
+        }
+        .decor-top-left { top: 30px; left: 30px; transform: rotate(-20deg); }
+        .decor-bottom-right { bottom: 30px; right: 30px; transform: rotate(15deg); }
+
+        /* Modern Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+
+        /* CTA Button Decoration */
+        .cta-button {
+            display: inline-block; padding: 15px 40px; background: linear-gradient(135deg, #4facfe, #00f2fe); 
+            color: white; font-weight: 800; border-radius: 50px; text-decoration: none; 
+            box-shadow: 0 5px 15px rgba(0,242,254,0.4); transition: box-shadow 0.3s ease, transform 0.3s ease; margin-top: 30px;
+        }
+        .cta-button:hover { box-shadow: 0 8px 25px rgba(0,242,254,0.6); transform: translateY(-2px); }
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-graduation-cap"></i> EduHub Pro</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#categories-section">Categories</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <section id="home">
+        <i class="fas fa-search decoration-element decor-top-left"></i>
+        <div id="introduction" class="content-box">
+            <h1>Ignite Your Path with EduHub</h1>
+            <p>Access unlimited knowledge. Ang iyong journey patungo sa excellence ay magsisimula rito.</p>
+            <a href="#categories-section" class="cta-button">Explore Resources</a>
+        </div>
+        <div id="featured" class="content-box">
+            <h3><i class="fas fa-star" style="color: #f1c40f;"></i> Featured: <strong>AI Foundations Mastery Course</strong></h3>
+            <p>Master the essentials of Artificial Intelligence with our most popular comprehensive course.</p>
+        </div>
+    </section>
+
+    <section id="categories-section">
+        <h1 class="section-title">Explore Categories</h1>
+        <div class="grid">
+            <div id="categories" class="content-box">
+                <i class="fas fa-code icon"></i>
+                <h2>Web Development</h2>
+                <ul>
+                    <li>Mastering React</li>
+                    <li>Python for Beginners</li>
+                    <li>Mobile App Design</li>
+                </ul>
+            </div>
+            <div id="resources" class="content-box">
+                <i class="fas fa-book-open icon"></i>
+                <h2>Digital Library</h2>
+                <p>E-books, downloadable cheatsheets, and project files.</p>
+                <a href="#" class="cta-button">View Library</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div id="mission" class="content-box">
+            <i class="fas fa-bullseye icon"></i>
+            <h2>Our Mission</h2>
+            <p>To provide high-quality, accessible, and engaging educational resources for everyone, everywhere.</p>
+        </div>
+        <div id="contact" class="content-box">
+            <i class="fas fa-envelope icon"></i>
+            <h2>Contact Us</h2>
+            <p>hello@eduhubpro.com |09851591507 | Mindoro, Philippines</p>
+        </div>
+        <i class="fas fa-lightbulb decoration-element decor-bottom-right"></i>
+    </section>
+
+</body>
+</html>
